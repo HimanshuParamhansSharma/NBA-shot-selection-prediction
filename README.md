@@ -67,3 +67,5 @@ The project is implemented in **Python 3.x** using the following key libraries:
 - **🧠 Advanced Deep Learning:** Implementing specialized spatial architectures (e.g., CNNs on binned court heatmaps) to capture non-linear spatial court dynamics.
 - **⏱️ Contextual Feature Expansion:** Incorporating real-time defender distance, fatigue tracking, and game score differential.
 - **💻 Model Deployment:** Packaging the predictive pipeline into a REST API or web dashboard for real-time strategy visualization.
+
+- Author - Himanshu Sharma
