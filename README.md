@@ -1,5 +1,5 @@
-# NBA-shot-selection-prediction
-# NBA Shot Selection Prediction – Capstone Project
+
+
 
 # 🏀 NBA Shot Selection Prediction – Capstone Project
 
